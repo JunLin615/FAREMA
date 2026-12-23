@@ -9,7 +9,9 @@ The mission reviewer first records a judgment from the brief and raw evidence. T
 ## Research materials
 
 - [Architecture discussion in OS Optics Agent](https://github.com/JunLin615/os-optics-agent/issues/12)
-- [Figure 2 reference implementation and synthetic tests](reference/fig2/README.md)
+- [Figure 2 experiment plan v0.4](experiments/fig2-v0.4/README.md) · [中文实验计划](experiments/fig2-v0.4/plan.md)
+- [Calibration and launch criteria](experiments/fig2-v0.4/calibration.md) · [Compute and schedule estimates](experiments/fig2-v0.4/compute.md)
+- [Figure 2 reference implementation and synthetic tests for v0.2](reference/fig2/README.md)
 - [Integration tracking](https://github.com/JunLin615/FAREMA/issues)
 
 The first study asks whether teams can find **and retain** better optical designs under a fixed simulation budget without human intervention. The current material specifies how to evaluate that question. Optical qualification and comparative runs are pending.
@@ -23,4 +25,4 @@ python -B -m unittest discover -s reference/fig2 -v
 python -B reference/fig2/stop_rule.py
 ```
 
-These checks use synthetic events and arithmetic. They require only the Python standard library.
+These checks use synthetic events and arithmetic. They require only the Python standard library. They cover the v0.2 examples. See the [v0.4 integration changes](experiments/fig2-v0.4/README.md#what-changes-for-integration) before adapting them for the planned study.

@@ -1,6 +1,6 @@
 # Figure 2 integration reference
 
-Protocol v0.2 is provisionally frozen. The examples use synthetic measurements. No prescription, calibration value, model assignment, held-out draw or experimental result is distributed here.
+**These examples target v0.2.** Use the [v0.4 experiment plan](../../experiments/fig2-v0.4/README.md) for current portfolio limits, checkpoints, optical qualification and allocation. The examples below retain the older settings and use synthetic measurements. No prescription, calibration value, model assignment, held-out draw or experimental result is distributed here.
 
 ## Start with the handoff test
 
